@@ -1,0 +1,12 @@
+# Backups Fusion
+*.00*
+*.01*
+
+# Executables
+*.exe
+releases/
+*.dll
+
+# Fichiers Windows
+Thumbs.db
+desktop.ini
